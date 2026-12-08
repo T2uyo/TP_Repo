@@ -1,0 +1,56 @@
+{
+  "suid": [
+    {
+      "cale": "/bin/mount",
+      "nume": "mount",
+      "risc": "normal"
+    },
+    {
+      "cale": "/bin/su",
+      "nume": "su",
+      "risc": "normal"
+    },
+    {
+      "cale": "/usr/bin/awk",
+      "nume": "awk",
+      "risc": "mare"
+    },
+    {
+      "cale": "/usr/bin/passwd",
+      "nume": "passwd",
+      "risc": "normal"
+    },
+    {
+      "cale": "/usr/bin/python3",
+      "nume": "python3",
+      "risc": "mare"
+    },
+    {
+      "cale": "/usr/bin/sudo",
+      "nume": "sudo",
+      "risc": "normal"
+    }
+  ],
+  "sudo": [
+    {
+      "user": "dev",
+      "drept": "(ALL) NOPASSWD: /usr/bin/python3",
+      "risc": "mare"
+    },
+    {
+      "user": "dev",
+      "drept": "(ALL) /usr/bin/systemctl",
+      "risc": "normal"
+    }
+  ],
+  "cron": [
+    {
+      "user": "root",
+      "comanda": "/opt/scripts/collect.sh"
+    },
+    {
+      "user": "dev",
+      "comanda": "/home/dev/nightly.sh"
+    }
+  ]
+}
